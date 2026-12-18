@@ -1,0 +1,363 @@
+
+========== Zadanie 1: Banknote ==========
+Sequential(
+  (0): Linear(in_features=4, out_features=8, bias=True)
+  (1): ReLU()
+  (2): Linear(in_features=8, out_features=4, bias=True)
+  (3): ReLU()
+  (4): Linear(in_features=4, out_features=2, bias=True)
+)
+Epoka 1/100: strata = 0.6994, accuracy = 55.49%
+Epoka 2/100: strata = 0.6922, accuracy = 55.49%
+Epoka 3/100: strata = 0.6899, accuracy = 55.49%
+Epoka 4/100: strata = 0.6891, accuracy = 55.49%
+Epoka 5/100: strata = 0.6886, accuracy = 55.49%
+Epoka 6/100: strata = 0.6880, accuracy = 55.49%
+Epoka 7/100: strata = 0.6874, accuracy = 55.49%
+Epoka 8/100: strata = 0.6848, accuracy = 55.49%
+Epoka 9/100: strata = 0.6757, accuracy = 55.49%
+Epoka 10/100: strata = 0.6513, accuracy = 63.95%
+Epoka 11/100: strata = 0.6085, accuracy = 82.70%
+Epoka 12/100: strata = 0.5530, accuracy = 89.31%
+Epoka 13/100: strata = 0.4942, accuracy = 91.64%
+Epoka 14/100: strata = 0.4375, accuracy = 92.81%
+Epoka 15/100: strata = 0.3866, accuracy = 94.07%
+Epoka 16/100: strata = 0.3440, accuracy = 95.72%
+Epoka 17/100: strata = 0.3095, accuracy = 96.11%
+Epoka 18/100: strata = 0.2823, accuracy = 96.70%
+Epoka 19/100: strata = 0.2605, accuracy = 96.89%
+Epoka 20/100: strata = 0.2420, accuracy = 97.28%
+Epoka 21/100: strata = 0.2259, accuracy = 97.38%
+Epoka 22/100: strata = 0.2117, accuracy = 97.76%
+Epoka 23/100: strata = 0.1992, accuracy = 98.06%
+Epoka 24/100: strata = 0.1877, accuracy = 98.06%
+Epoka 25/100: strata = 0.1775, accuracy = 98.06%
+Epoka 26/100: strata = 0.1681, accuracy = 98.06%
+Epoka 27/100: strata = 0.1596, accuracy = 98.25%
+Epoka 28/100: strata = 0.1516, accuracy = 98.35%
+Epoka 29/100: strata = 0.1444, accuracy = 98.35%
+Epoka 30/100: strata = 0.1376, accuracy = 98.54%
+Epoka 31/100: strata = 0.1315, accuracy = 98.64%
+Epoka 32/100: strata = 0.1257, accuracy = 98.64%
+Epoka 33/100: strata = 0.1203, accuracy = 98.64%
+Epoka 34/100: strata = 0.1081, accuracy = 98.64%
+Epoka 35/100: strata = 0.0675, accuracy = 98.93%
+Epoka 36/100: strata = 0.0405, accuracy = 99.13%
+Epoka 37/100: strata = 0.0278, accuracy = 99.71%
+Epoka 38/100: strata = 0.0222, accuracy = 99.71%
+Epoka 39/100: strata = 0.0195, accuracy = 99.71%
+Epoka 40/100: strata = 0.0173, accuracy = 99.81%
+Epoka 41/100: strata = 0.0156, accuracy = 99.90%
+Epoka 42/100: strata = 0.0145, accuracy = 100.00%
+Epoka 43/100: strata = 0.0134, accuracy = 100.00%
+Epoka 44/100: strata = 0.0125, accuracy = 100.00%
+Epoka 45/100: strata = 0.0117, accuracy = 100.00%
+Epoka 46/100: strata = 0.0109, accuracy = 100.00%
+Epoka 47/100: strata = 0.0102, accuracy = 100.00%
+Epoka 48/100: strata = 0.0096, accuracy = 100.00%
+Epoka 49/100: strata = 0.0092, accuracy = 100.00%
+Epoka 50/100: strata = 0.0088, accuracy = 100.00%
+Epoka 51/100: strata = 0.0081, accuracy = 100.00%
+Epoka 52/100: strata = 0.0077, accuracy = 100.00%
+Epoka 53/100: strata = 0.0073, accuracy = 100.00%
+Epoka 54/100: strata = 0.0071, accuracy = 100.00%
+Epoka 55/100: strata = 0.0067, accuracy = 100.00%
+Epoka 56/100: strata = 0.0063, accuracy = 100.00%
+Epoka 57/100: strata = 0.0060, accuracy = 100.00%
+Epoka 58/100: strata = 0.0058, accuracy = 100.00%
+Epoka 59/100: strata = 0.0058, accuracy = 100.00%
+Epoka 60/100: strata = 0.0052, accuracy = 100.00%
+Epoka 61/100: strata = 0.0050, accuracy = 100.00%
+Epoka 62/100: strata = 0.0048, accuracy = 100.00%
+Epoka 63/100: strata = 0.0045, accuracy = 100.00%
+Epoka 64/100: strata = 0.0044, accuracy = 100.00%
+Epoka 65/100: strata = 0.0042, accuracy = 100.00%
+Epoka 66/100: strata = 0.0041, accuracy = 100.00%
+Epoka 67/100: strata = 0.0040, accuracy = 100.00%
+Epoka 68/100: strata = 0.0037, accuracy = 100.00%
+Epoka 69/100: strata = 0.0035, accuracy = 100.00%
+Epoka 70/100: strata = 0.0034, accuracy = 100.00%
+Epoka 71/100: strata = 0.0033, accuracy = 100.00%
+Epoka 72/100: strata = 0.0031, accuracy = 100.00%
+Epoka 73/100: strata = 0.0030, accuracy = 100.00%
+Epoka 74/100: strata = 0.0029, accuracy = 100.00%
+Epoka 75/100: strata = 0.0028, accuracy = 100.00%
+Epoka 76/100: strata = 0.0027, accuracy = 100.00%
+Epoka 77/100: strata = 0.0028, accuracy = 100.00%
+Epoka 78/100: strata = 0.0025, accuracy = 100.00%
+Epoka 79/100: strata = 0.0024, accuracy = 100.00%
+Epoka 80/100: strata = 0.0024, accuracy = 100.00%
+Epoka 81/100: strata = 0.0022, accuracy = 100.00%
+Epoka 82/100: strata = 0.0021, accuracy = 100.00%
+Epoka 83/100: strata = 0.0021, accuracy = 100.00%
+Epoka 84/100: strata = 0.0020, accuracy = 100.00%
+Epoka 85/100: strata = 0.0019, accuracy = 100.00%
+Epoka 86/100: strata = 0.0018, accuracy = 100.00%
+Epoka 87/100: strata = 0.0018, accuracy = 100.00%
+Epoka 88/100: strata = 0.0017, accuracy = 100.00%
+Epoka 89/100: strata = 0.0017, accuracy = 100.00%
+Epoka 90/100: strata = 0.0016, accuracy = 100.00%
+Epoka 91/100: strata = 0.0016, accuracy = 100.00%
+Epoka 92/100: strata = 0.0015, accuracy = 100.00%
+Epoka 93/100: strata = 0.0015, accuracy = 100.00%
+Epoka 94/100: strata = 0.0014, accuracy = 100.00%
+Epoka 95/100: strata = 0.0014, accuracy = 100.00%
+Epoka 96/100: strata = 0.0013, accuracy = 100.00%
+Epoka 97/100: strata = 0.0013, accuracy = 100.00%
+Epoka 98/100: strata = 0.0012, accuracy = 100.00%
+Epoka 99/100: strata = 0.0012, accuracy = 100.00%
+Epoka 100/100: strata = 0.0012, accuracy = 100.00%
+
+Porownanie na zbiorze testowym:
+Siec neuronowa: Accuracy = 100.00%, F1 (macro) = 1.000
+Decision Tree: Accuracy = 97.08%, F1 (macro) = 0.971
+SVM RBF: Accuracy = 100.00%, F1 (macro) = 1.000
+
+========== Zadanie 2: CIFAR10 ==========
+Sequential(
+  (0): Conv2d(3, 32, kernel_size=(3, 3), stride=(1, 1))
+  (1): ReLU()
+  (2): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (3): Conv2d(32, 64, kernel_size=(3, 3), stride=(1, 1))
+  (4): ReLU()
+  (5): MaxPool2d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+  (6): Flatten(start_dim=1, end_dim=-1)
+  (7): Linear(in_features=2304, out_features=64, bias=True)
+  (8): ReLU()
+  (9): Linear(in_features=64, out_features=10, bias=True)
+)
+Epoka 1/10: strata = 1.5843, accuracy = 42.72%
+Epoka 2/10: strata = 1.2841, accuracy = 54.18%
+Epoka 3/10: strata = 1.1462, accuracy = 59.44%
+Epoka 4/10: strata = 1.0456, accuracy = 63.30%
+Epoka 5/10: strata = 0.9833, accuracy = 65.59%
+Epoka 6/10: strata = 0.9316, accuracy = 67.46%
+Epoka 7/10: strata = 0.8914, accuracy = 68.94%
+Epoka 8/10: strata = 0.8536, accuracy = 70.34%
+Epoka 9/10: strata = 0.8262, accuracy = 71.23%
+Epoka 10/10: strata = 0.7952, accuracy = 72.31%
+
+CIFAR10: Accuracy na zbiorze testowym = 65.88%
+              precision    recall  f1-score   support
+
+    airplane       0.76      0.64      0.70      1000
+  automobile       0.84      0.70      0.77      1000
+        bird       0.54      0.54      0.54      1000
+         cat       0.42      0.60      0.50      1000
+        deer       0.66      0.53      0.59      1000
+         dog       0.57      0.55      0.56      1000
+        frog       0.65      0.84      0.73      1000
+       horse       0.83      0.64      0.72      1000
+        ship       0.73      0.82      0.77      1000
+       truck       0.75      0.73      0.74      1000
+
+    accuracy                           0.66     10000
+   macro avg       0.68      0.66      0.66     10000
+weighted avg       0.68      0.66      0.66     10000
+
+Przykladowe predykcje (prawdziwa -> przewidziana):
+  truck -> cat
+  cat -> frog
+  deer -> dog
+  cat -> cat
+  dog -> cat
+
+========== Zadanie 3: Fashion-MNIST ==========
+
+--- Siec mala ---
+Epoka 1/10: strata = 0.7851, accuracy = 73.98%
+Epoka 2/10: strata = 0.4797, accuracy = 83.53%
+Epoka 3/10: strata = 0.4374, accuracy = 84.96%
+Epoka 4/10: strata = 0.4169, accuracy = 85.47%
+Epoka 5/10: strata = 0.4045, accuracy = 85.84%
+Epoka 6/10: strata = 0.3929, accuracy = 86.30%
+Epoka 7/10: strata = 0.3836, accuracy = 86.56%
+Epoka 8/10: strata = 0.3780, accuracy = 86.73%
+Epoka 9/10: strata = 0.3707, accuracy = 86.98%
+Epoka 10/10: strata = 0.3677, accuracy = 87.09%
+Siec mala: Accuracy na zbiorze testowym = 85.30%
+              precision    recall  f1-score   support
+
+     T-shirt       0.79      0.85      0.82      1000
+     Trouser       0.98      0.96      0.97      1000
+    Pullover       0.72      0.77      0.74      1000
+       Dress       0.85      0.88      0.87      1000
+        Coat       0.68      0.84      0.75      1000
+      Sandal       0.95      0.94      0.95      1000
+       Shirt       0.74      0.44      0.55      1000
+     Sneaker       0.94      0.93      0.93      1000
+         Bag       0.95      0.95      0.95      1000
+  Ankle boot       0.94      0.96      0.95      1000
+
+    accuracy                           0.85     10000
+   macro avg       0.85      0.85      0.85     10000
+weighted avg       0.85      0.85      0.85     10000
+
+
+--- Siec duza ---
+Epoka 1/10: strata = 0.5562, accuracy = 80.03%
+Epoka 2/10: strata = 0.3677, accuracy = 86.61%
+Epoka 3/10: strata = 0.3319, accuracy = 87.92%
+Epoka 4/10: strata = 0.3058, accuracy = 88.60%
+Epoka 5/10: strata = 0.2892, accuracy = 89.23%
+Epoka 6/10: strata = 0.2731, accuracy = 89.89%
+Epoka 7/10: strata = 0.2611, accuracy = 90.25%
+Epoka 8/10: strata = 0.2504, accuracy = 90.71%
+Epoka 9/10: strata = 0.2381, accuracy = 91.05%
+Epoka 10/10: strata = 0.2272, accuracy = 91.42%
+Siec duza: Accuracy na zbiorze testowym = 88.00%
+              precision    recall  f1-score   support
+
+     T-shirt       0.80      0.86      0.83      1000
+     Trouser       0.98      0.97      0.98      1000
+    Pullover       0.75      0.87      0.80      1000
+       Dress       0.88      0.89      0.89      1000
+        Coat       0.75      0.85      0.80      1000
+      Sandal       0.98      0.96      0.97      1000
+       Shirt       0.84      0.49      0.62      1000
+     Sneaker       0.93      0.97      0.95      1000
+         Bag       0.95      0.98      0.97      1000
+  Ankle boot       0.97      0.95      0.96      1000
+
+    accuracy                           0.88     10000
+   macro avg       0.88      0.88      0.88     10000
+weighted avg       0.88      0.88      0.88     10000
+
+
+Porownanie rozmiarow sieci:
+Siec mala: parametry = 12730, Accuracy = 85.30%, czas uczenia = 5 s
+Siec duza: parametry = 567434, Accuracy = 88.00%, czas uczenia = 25 s
+
+========== Zadanie 4: Palmer Penguins ==========
+Liczba pingwinow: 342
+species
+Adelie       151
+Gentoo       123
+Chinstrap     68
+Name: count, dtype: int64
+Sequential(
+  (0): Linear(in_features=4, out_features=16, bias=True)
+  (1): ReLU()
+  (2): Linear(in_features=16, out_features=8, bias=True)
+  (3): ReLU()
+  (4): Linear(in_features=8, out_features=3, bias=True)
+)
+Epoka 1/100: strata = 1.0540, accuracy = 44.92%
+Epoka 2/100: strata = 1.0270, accuracy = 51.17%
+Epoka 3/100: strata = 0.9918, accuracy = 58.98%
+Epoka 4/100: strata = 0.9379, accuracy = 76.56%
+Epoka 5/100: strata = 0.8691, accuracy = 81.25%
+Epoka 6/100: strata = 0.7870, accuracy = 83.20%
+Epoka 7/100: strata = 0.6988, accuracy = 82.81%
+Epoka 8/100: strata = 0.6084, accuracy = 83.20%
+Epoka 9/100: strata = 0.5243, accuracy = 84.38%
+Epoka 10/100: strata = 0.4507, accuracy = 87.50%
+Epoka 11/100: strata = 0.3898, accuracy = 89.45%
+Epoka 12/100: strata = 0.3358, accuracy = 92.19%
+Epoka 13/100: strata = 0.2902, accuracy = 95.70%
+Epoka 14/100: strata = 0.2523, accuracy = 95.70%
+Epoka 15/100: strata = 0.2194, accuracy = 96.09%
+Epoka 16/100: strata = 0.1926, accuracy = 96.48%
+Epoka 17/100: strata = 0.1684, accuracy = 96.48%
+Epoka 18/100: strata = 0.1491, accuracy = 96.88%
+Epoka 19/100: strata = 0.1326, accuracy = 96.88%
+Epoka 20/100: strata = 0.1189, accuracy = 97.27%
+Epoka 21/100: strata = 0.1076, accuracy = 97.27%
+Epoka 22/100: strata = 0.0979, accuracy = 97.66%
+Epoka 23/100: strata = 0.0906, accuracy = 97.66%
+Epoka 24/100: strata = 0.0828, accuracy = 97.66%
+Epoka 25/100: strata = 0.0772, accuracy = 98.05%
+Epoka 26/100: strata = 0.0724, accuracy = 98.05%
+Epoka 27/100: strata = 0.0676, accuracy = 98.05%
+Epoka 28/100: strata = 0.0639, accuracy = 98.05%
+Epoka 29/100: strata = 0.0600, accuracy = 98.05%
+Epoka 30/100: strata = 0.0567, accuracy = 98.44%
+Epoka 31/100: strata = 0.0545, accuracy = 98.44%
+Epoka 32/100: strata = 0.0519, accuracy = 98.44%
+Epoka 33/100: strata = 0.0490, accuracy = 98.44%
+Epoka 34/100: strata = 0.0469, accuracy = 98.44%
+Epoka 35/100: strata = 0.0454, accuracy = 98.44%
+Epoka 36/100: strata = 0.0436, accuracy = 98.44%
+Epoka 37/100: strata = 0.0416, accuracy = 98.44%
+Epoka 38/100: strata = 0.0405, accuracy = 98.44%
+Epoka 39/100: strata = 0.0390, accuracy = 98.83%
+Epoka 40/100: strata = 0.0379, accuracy = 98.83%
+Epoka 41/100: strata = 0.0362, accuracy = 98.83%
+Epoka 42/100: strata = 0.0352, accuracy = 98.83%
+Epoka 43/100: strata = 0.0338, accuracy = 98.83%
+Epoka 44/100: strata = 0.0328, accuracy = 98.83%
+Epoka 45/100: strata = 0.0316, accuracy = 98.83%
+Epoka 46/100: strata = 0.0311, accuracy = 98.83%
+Epoka 47/100: strata = 0.0295, accuracy = 98.83%
+Epoka 48/100: strata = 0.0288, accuracy = 98.83%
+Epoka 49/100: strata = 0.0280, accuracy = 98.83%
+Epoka 50/100: strata = 0.0275, accuracy = 98.83%
+Epoka 51/100: strata = 0.0268, accuracy = 98.83%
+Epoka 52/100: strata = 0.0255, accuracy = 98.83%
+Epoka 53/100: strata = 0.0249, accuracy = 98.83%
+Epoka 54/100: strata = 0.0242, accuracy = 98.83%
+Epoka 55/100: strata = 0.0238, accuracy = 98.83%
+Epoka 56/100: strata = 0.0231, accuracy = 99.22%
+Epoka 57/100: strata = 0.0232, accuracy = 99.22%
+Epoka 58/100: strata = 0.0225, accuracy = 99.22%
+Epoka 59/100: strata = 0.0215, accuracy = 99.61%
+Epoka 60/100: strata = 0.0211, accuracy = 99.61%
+Epoka 61/100: strata = 0.0207, accuracy = 99.61%
+Epoka 62/100: strata = 0.0201, accuracy = 99.61%
+Epoka 63/100: strata = 0.0198, accuracy = 99.61%
+Epoka 64/100: strata = 0.0195, accuracy = 99.61%
+Epoka 65/100: strata = 0.0191, accuracy = 99.61%
+Epoka 66/100: strata = 0.0187, accuracy = 99.61%
+Epoka 67/100: strata = 0.0184, accuracy = 99.61%
+Epoka 68/100: strata = 0.0181, accuracy = 99.61%
+Epoka 69/100: strata = 0.0179, accuracy = 99.61%
+Epoka 70/100: strata = 0.0174, accuracy = 99.61%
+Epoka 71/100: strata = 0.0172, accuracy = 99.61%
+Epoka 72/100: strata = 0.0168, accuracy = 99.61%
+Epoka 73/100: strata = 0.0165, accuracy = 99.61%
+Epoka 74/100: strata = 0.0163, accuracy = 99.61%
+Epoka 75/100: strata = 0.0160, accuracy = 99.61%
+Epoka 76/100: strata = 0.0157, accuracy = 99.61%
+Epoka 77/100: strata = 0.0156, accuracy = 99.61%
+Epoka 78/100: strata = 0.0155, accuracy = 99.61%
+Epoka 79/100: strata = 0.0151, accuracy = 99.61%
+Epoka 80/100: strata = 0.0149, accuracy = 99.61%
+Epoka 81/100: strata = 0.0145, accuracy = 99.61%
+Epoka 82/100: strata = 0.0144, accuracy = 99.61%
+Epoka 83/100: strata = 0.0145, accuracy = 99.61%
+Epoka 84/100: strata = 0.0142, accuracy = 99.61%
+Epoka 85/100: strata = 0.0141, accuracy = 99.61%
+Epoka 86/100: strata = 0.0138, accuracy = 99.61%
+Epoka 87/100: strata = 0.0135, accuracy = 99.61%
+Epoka 88/100: strata = 0.0140, accuracy = 99.61%
+Epoka 89/100: strata = 0.0138, accuracy = 99.61%
+Epoka 90/100: strata = 0.0129, accuracy = 100.00%
+Epoka 91/100: strata = 0.0129, accuracy = 99.61%
+Epoka 92/100: strata = 0.0128, accuracy = 99.61%
+Epoka 93/100: strata = 0.0129, accuracy = 99.61%
+Epoka 94/100: strata = 0.0127, accuracy = 99.61%
+Epoka 95/100: strata = 0.0130, accuracy = 99.61%
+Epoka 96/100: strata = 0.0136, accuracy = 99.61%
+Epoka 97/100: strata = 0.0122, accuracy = 99.61%
+Epoka 98/100: strata = 0.0119, accuracy = 99.61%
+Epoka 99/100: strata = 0.0119, accuracy = 99.61%
+Epoka 100/100: strata = 0.0117, accuracy = 99.61%
+
+Accuracy na zbiorze testowym = 100.00%
+              precision    recall  f1-score   support
+
+      Adelie       1.00      1.00      1.00        38
+   Chinstrap       1.00      1.00      1.00        17
+      Gentoo       1.00      1.00      1.00        31
+
+    accuracy                           1.00        86
+   macro avg       1.00      1.00      1.00        86
+weighted avg       1.00      1.00      1.00        86
+
+Przykladowe dane (3 probki):
+ bill_length_mm  bill_depth_mm  flipper_length_mm  body_mass_g
+           42.0           19.5              200.0       4050.0
+           42.3           21.2              191.0       4150.0
+           50.0           16.3              230.0       5700.0
+Rzeczywiste gatunki: ['Adelie', 'Adelie', 'Gentoo']
+Przewidziane:        ['Adelie', 'Adelie', 'Gentoo']
